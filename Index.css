@@ -1,0 +1,93 @@
+body{
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #dfe9f3, #ffffff);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+h1{
+    color: hsl(240, 86%, 46%);
+    margin-bottom: 15px;
+    font-size: 2em;
+}
+
+form{
+    background-color: white;
+    text-align: center;
+    max-width: 400px;
+    width: 100%;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0px 8px 20px hsla(0, 0%, 0%, 0.2);
+}
+
+#textBox{
+    width: 80%;
+    text-align: center;
+    font-size: 2em;
+    border: 2px solid hsl(0, 0%, 70%);
+    border-radius: 8px;
+    padding: 10px;
+    margin-bottom: 20px;
+    outline: none;
+}
+
+#textBox:focus{
+    border-color: hsl(240, 86%, 46%);
+    box-shadow: 0 0 8px hsla(240, 86%, 46%, 0.4);
+}
+
+label{
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-left: 8px;
+}
+
+input[type="radio"]{
+    margin-top: 15px;
+    margin-right: 5px;
+    cursor: pointer;
+}
+
+label{
+    font-size: 1.2em;
+    font-weight: bold;
+}
+
+button{
+    margin-top: 25px;
+    background-color: hsl(0, 90%, 70%);
+    color: white;
+    font-size: 1.3em;
+    font-weight: bold;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: hsl(0, 90%, 55%);
+    transform: scale(1.05);
+}
+
+#result{
+    margin-top: 20px;
+    font-size: 1.7em;
+    font-weight: bold;
+    color: hsl(240, 86%, 35%);
+}
+
+#textBox{
+    width: 230px;
+    text-align: center;
+    font-size: 1em;
+    border: 2px solid hsl(0, 0%, 70%);
+    border-radius: 8px;
+    padding: 8px;
+    margin-bottom: 20px;
+}
